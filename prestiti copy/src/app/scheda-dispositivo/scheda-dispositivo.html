@@ -1,0 +1,17 @@
+<article class="scheda"
+    [attr.data-inventario]="mioDispositivo.inventario"
+    [attr.aria-label]="'Dispositivo ' + mioDispositivo.inventario"
+    [class.disponibile]="mioDispositivo.stato == 'disponibile'"
+    [class.in-prestito]="mioDispositivo.stato == 'in prestito'"
+    [class.manutenzione]="mioDispositivo.stato == 'manutenzione'"
+    >
+    <h2>{{ mioDispositivo.marca }} - {{ mioDispositivo.modello }}</h2>
+    <p>Inventario: {{ mioDispositivo.inventario }}</p>
+    <p>Stato: {{ mioDispositivo.stato }}</p>
+
+    <div class="barra-contenitore" title="Vita già trascorsa">
+        <div class="barra" [style.width.%]="lunghezzaBarraVita()"></div>
+    </div>
+
+    <button [disabled]="mioDispositivo.stato != 'disponibile'">Richiedi in prestito</button>
+</article>

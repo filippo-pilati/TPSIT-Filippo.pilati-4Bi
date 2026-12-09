@@ -1,0 +1,65 @@
+/* Stili del solo componente radice: intestazione e scheda del dispositivo.
+   Il selettore :host indica l'elemento <app-root> che contiene il componente. */
+
+:host {
+  display: block;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.intestazione {
+  border-bottom: 2px solid #1e3a5f;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.intestazione h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #1e3a5f;
+}
+
+.sottotitolo {
+  margin: 0.25rem 0 0;
+  color: #5a6b7d;
+  font-size: 0.95rem;
+}
+
+.contenuto > p {
+  margin: 0 0 1.5rem;
+  color: #33414f;
+}
+
+.scheda {
+  background-color: #ffffff;
+  border: 1px solid #d6dde4;
+  border-radius: 8px;
+  padding: 1.25rem;
+  max-width: 26rem;
+}
+
+.scheda h2 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 1.2rem;
+  color: #1e3a5f;
+}
+
+.inventario {
+  margin: 0;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: #5a6b7d;
+}
+
+.dettagli {
+  margin: 0 0 0.5rem;
+  color: #33414f;
+}
+
+.stato {
+  margin: 0;
+  font-weight: 600;
+  color: #1b6b4a;
+}

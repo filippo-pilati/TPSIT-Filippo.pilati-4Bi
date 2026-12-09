@@ -1,0 +1,16 @@
+/* You can add global styles to this file, and also import other style files */
+/* Stili validi per tutta l'applicazione.
+   Il file è registrato in angular.json, alla voce "styles" del target di compilazione. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1c2733;
+  background-color: #f4f6f8;
+}
